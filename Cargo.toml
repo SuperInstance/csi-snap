@@ -1,0 +1,18 @@
+[package]
+name = "csi-snap"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Snap (level-crossing) sampling adaptation layer for WiFi CSI sensing: deadband send-on-delta, lattice crossing detection with hysteresis, and a byte-budget ledger. no_std, zero dependencies."
+repository = "https://github.com/SuperInstance/csi-snap"
+homepage = "https://github.com/SuperInstance/csi-snap"
+keywords = ["csi", "wifi", "sensing", "no-std", "event-driven"]
+categories = ["no-std", "embedded", "data-structures"]
+
+[lib]
+name = "csi_snap"
+path = "src/lib.rs"
+
+[profile.release]
+opt-level = 3

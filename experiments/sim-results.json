@@ -1,0 +1,36 @@
+{
+  "seed": 20261227,
+  "duration_s": 120.0,
+  "native_rate_hz": 100.0,
+  "fixed": {
+    "bytes": 134400,
+    "frames": 1200,
+    "presence_edges_s": [
+      21.1,
+      71.2,
+      85.2,
+      85.4
+    ],
+    "edge_latency_s": [
+      1.1,
+      0.2
+    ],
+    "breathing_peak_hz": 0.25
+  },
+  "csi_snap": {
+    "bytes": 23584,
+    "records": 2948,
+    "presence_edges_s": [
+      20.7,
+      85.3,
+      117.0
+    ],
+    "edge_latency_s": [
+      0.7,
+      0.3
+    ],
+    "breathing_peak_hz": 0.25
+  },
+  "true_breathing_hz": 0.25,
+  "bytes_ratio_fixed_over_snap": 5.7
+}
